@@ -1,6 +1,6 @@
 # What home repairs cost in US cities: prices written on city permits
 
-In many US cities a permit is needed before a company puts in a water heater, a sewer line or new water pipes, or repairs a house after a fire, and the price of the job is written on it. This is what 6,687 permits say, by place and, for the plumbing work, by company. No row holds a name or an address of a home.
+In many US cities a permit is needed before a company puts in a water heater, a sewer line or new water pipes, or repairs a house after a fire, and the price of the job is written on it. This is what 9,118 permits say, by place and, for the plumbing work, by company. No row holds a name or an address of a home.
 
 ## New water heater with a tank
 
@@ -8,39 +8,49 @@ With a check of a price you were given: [waterdamagerepair.now/water-heater-perm
 
 | Place | Permits | Middle price | Half were between |
 |---|---:|---:|---|
-| Marin County, CA | 108 | $3,355 | $2,500 and $4,550 |
-| Everett, WA | 681 | $2,776 | $2,320 and $3,550 |
-| Corona, CA | 140 | $2,300 | $1,575 and $2,900 |
-| Rockford, IL | 389 | $2,294 | $1,895 and $2,714 |
-| Baton Rouge, LA | 92 | $2,125 | $1,850 and $2,598 |
-| Buffalo, NY | 243 | $1,950 | $1,700 and $2,655 |
-| Kansas City, MO | 206 | $1,500 | $980 and $1,661 |
-| Cleveland, OH | 1,644 | $1,500 | $800 and $2,200 |
-| Orlando, FL | 201 | $1,500 | $1,100 and $1,980 |
+| Marin County, CA | 283 | $3,400 | $2,308 and $4,500 |
+| Everett, WA | 765 | $2,758 | $2,300 and $3,512 |
+| Corona, CA | 143 | $2,300 | $1,500 and $2,878 |
+| Rockford, IL | 811 | $2,194 | $1,987 and $2,477 |
+| Baton Rouge, LA | 115 | $2,095 | $1,847 and $2,521 |
+| Buffalo, NY | 272 | $1,950 | $1,700 and $2,649 |
+| Kansas City, MO | 892 | $1,748 | $1,300 and $2,384 |
+| Cleveland, OH | 1,823 | $1,500 | $799 and $2,200 |
+| Orlando, FL | 206 | $1,500 | $1,100 and $1,979 |
 
 | Company | Place | Permits | Middle price | Half were between |
 |---|---|---:|---:|---|
-| Fast Water Heater Company | Everett, WA | 292 | $2,538 | $2,229 and $2,914 |
-| CM Heating | Everett, WA | 60 | $3,791 | $3,500 and $4,327 |
+| Peter Levi Plumbing | Marin County, CA | 44 | $4,750 | $4,000 and $5,000 |
+| Fast Water Heater Company | Marin County, CA | 43 | $3,227 | $2,724 and $3,810 |
+| Ongaro & Sons | Marin County, CA | 41 | $1,900 | $1,500 and $2,300 |
+| William Gotelli Plumbing | Marin County, CA | 21 | $4,800 | $4,000 and $5,400 |
+| Fast Water Heater Company | Everett, WA | 329 | $2,554 | $2,241 and $2,916 |
+| CM Heating | Everett, WA | 61 | $3,825 | $3,500 and $4,319 |
 | CM Air Pros | Everett, WA | 49 | $3,109 | $2,650 and $3,735 |
-| Fast Home Services | Everett, WA | 32 | $2,819 | $2,520 and $3,033 |
+| Fast Home Services | Everett, WA | 49 | $2,829 | $2,537 and $3,040 |
 | Smart Water Experts | Everett, WA | 29 | $2,894 | $2,741 and $3,044 |
-| Black Diamond Plumbing & Mechanical | Rockford, IL | 137 | $2,531 | $2,312 and $2,936 |
+| The Plumbing & Drain Company | Everett, WA | 28 | $2,300 | $2,000 and $2,800 |
+| Pearson Plumbing & Heating | Rockford, IL | 308 | $2,115 | $2,115 and $2,280 |
+| Black Diamond Plumbing & Mechanical | Rockford, IL | 148 | $2,569 | $2,312 and $3,000 |
 | DRF Trusted Property Solutions | Rockford, IL | 72 | $2,271 | $2,115 and $2,480 |
-| Pearson Plumbing & Heating | Rockford, IL | 47 | $2,115 | $1,895 and $2,963 |
-| Total Plumbing & Heating | Rockford, IL | 27 | $1,800 | $1,563 and $2,534 |
-| Central Plumbing Company | Baton Rouge, LA | 59 | $2,066 | $1,890 and $2,356 |
-| Zenner & Ritter | Buffalo, NY | 66 | $1,977 | $1,769 and $2,937 |
-| J.R. Swanson Plumbing | Buffalo, NY | 58 | $1,775 | $1,650 and $1,969 |
-| Hometown Plumbing KC | Kansas City, MO | 55 | $1,561 | $1,500 and $1,661 |
+| Roto-Rooter | Rockford, IL | 53 | $2,231 | $2,106 and $2,376 |
+| Total Plumbing & Heating | Rockford, IL | 41 | $1,685 | $1,500 and $2,000 |
+| Central Plumbing Company | Baton Rouge, LA | 81 | $2,057 | $1,878 and $2,372 |
+| Zenner & Ritter | Buffalo, NY | 70 | $2,020 | $1,774 and $2,808 |
+| J.R. Swanson Plumbing | Buffalo, NY | 65 | $1,750 | $1,650 and $1,950 |
+| ARS Rescue Rooter | Kansas City, MO | 77 | $2,400 | $2,263 and $2,684 |
+| Buckner's Heating & Cooling | Kansas City, MO | 74 | $1,900 | $1,792 and $2,104 |
+| Hometown Plumbing KC | Kansas City, MO | 73 | $1,527 | $1,493 and $1,641 |
+| Everest Heating and Cooling | Kansas City, MO | 47 | $1,656 | $1,631 and $1,748 |
+| B & L Plumbing Service | Kansas City, MO | 21 | $975 | $950 and $980 |
 | H. Jack's Plumbing & Heating | Cleveland, OH | 190 | $2,100 | $2,000 and $2,400 |
 | Green Home Solutions | Cleveland, OH | 176 | $1,500 | $1,300 and $1,500 |
 | Geisel Heating & Air Conditioning | Cleveland, OH | 81 | $1,560 | $1,430 and $1,805 |
 | Roto-Rooter | Cleveland, OH | 74 | $2,500 | $1,500 and $2,500 |
 | Reader Tinning, Roofing & Furnace | Cleveland, OH | 72 | $2,500 | $2,500 and $3,000 |
-| Wilson Plumbing & Heating | Cleveland, OH | 60 | $2,991 | $2,461 and $3,883 |
-| Sal's Heating & Cooling | Cleveland, OH | 55 | $2,100 | $1,800 and $2,300 |
-| ARS Rescue Rooter | Cleveland, OH | 47 | $2,100 | $1,990 and $2,177 |
+| ARS Rescue Rooter | Cleveland, OH | 71 | $2,117 | $2,027 and $2,268 |
+| Wilson Plumbing & Heating | Cleveland, OH | 68 | $2,925 | $2,449 and $3,822 |
+| Sal's Heating & Cooling | Cleveland, OH | 63 | $2,000 | $1,800 and $2,300 |
 | Mercury Plumbing | Orlando, FL | 35 | $1,500 | $1,437 and $1,645 |
 
 ## Sewer line of a home, dug up or lined
@@ -50,13 +60,22 @@ With a check of a price you were given: [waterdamagerepair.now/sewer-line-cost](
 | Place | Permits | Middle price | Half were between |
 |---|---:|---:|---|
 | Rockford, IL | 287 | $7,699 | $6,787 and $8,698 |
+| Cleveland, OH | 573 | $6,800 | $5,000 and $9,000 |
 | Nashville, TN | 169 | $6,581 | $4,845 and $9,400 |
 | Everett, WA | 384 | $6,000 | $5,000 and $10,000 |
-| Cleveland, OH | 103 | $6,000 | $4,400 and $8,435 |
 
 | Company | Place | Permits | Middle price | Half were between |
 |---|---|---:|---:|---|
 | Roto-Rooter | Rockford, IL | 253 | $7,796 | $6,935 and $8,699 |
+| Mr. Rooter | Cleveland, OH | 135 | $8,000 | $6,500 and $9,500 |
+| ARS Rescue Rooter | Cleveland, OH | 53 | $8,500 | $6,706 and $13,000 |
+| Plunger Plumber | Cleveland, OH | 49 | $6,500 | $5,500 and $8,500 |
+| Carlong Plumbing Solutions | Cleveland, OH | 30 | $5,500 | $5,000 and $6,500 |
+| Roto-Rooter | Cleveland, OH | 22 | $8,500 | $7,500 and $8,500 |
+| H. Jack's Plumbing & Heating | Cleveland, OH | 21 | $9,800 | $8,200 and $10,000 |
+| Sewer Cleaning Company | Cleveland, OH | 20 | $6,150 | $5,000 and $7,865 |
+| Killeen Plumbing Company | Cleveland, OH | 19 | $5,000 | $4,350 and $5,350 |
+| Mayes and Sons Plumbing | Cleveland, OH | 15 | $5,018 | $4,000 and $6,163 |
 | Lee Company | Nashville, TN | 74 | $6,357 | $5,042 and $8,992 |
 | Pioneer Heating, Cooling, Electrical & Plumbing | Nashville, TN | 15 | $8,500 | $6,900 and $11,550 |
 | HomeService Plumbers | Everett, WA | 103 | $6,000 | $5,000 and $6,500 |
@@ -64,7 +83,6 @@ With a check of a price you were given: [waterdamagerepair.now/sewer-line-cost](
 | Roto-Rooter | Everett, WA | 27 | $10,000 | $8,349 and $11,496 |
 | South West Plumbing | Everett, WA | 25 | $15,000 | $12,136 and $20,630 |
 | Mr. Rooter | Everett, WA | 16 | $5,268 | $5,000 and $6,250 |
-| Mr. Rooter | Cleveland, OH | 16 | $8,750 | $6,800 and $11,025 |
 
 ## New water pipes in a whole home
 
@@ -112,6 +130,7 @@ With a check of a price you were given: [waterdamagerepair.now/house-fire-repair
 
 | Place | Permits | Middle price | Half were between |
 |---|---:|---:|---|
+| New York, NY | 335 | $140,000 | $75,000 and $216,980 |
 | Seattle, WA | 39 | $120,000 | $75,000 and $200,571 |
 | Chicago, IL | 175 | $80,000 | $43,487 and $150,000 |
 | Montgomery County, MD | 51 | $75,000 | $22,500 and $196,128 |
@@ -135,7 +154,8 @@ With a check of a price you were given: [waterdamagerepair.now/house-fire-repair
 - `data/sewer-line-permits.csv`: one row per sewer line job, with how it was done and its length in feet where the permit says it.
 - `data/repipe-permits.csv`: one row per home, with its size in square feet where the record holds it.
 - `data/water-line-permits.csv`: one row per new line, with its length in feet where the permit says it.
-- `data/house-fire-repair-permits.csv`: one row per home repaired after a fire: the building alone, without cleaning smoke or belongings. Los Angeles also says if a fire damaged at most 10% of the house.
+- `data/house-fire-repair-permits.csv`: one row per home repaired after a fire: the building alone, without cleaning smoke or belongings. Los Angeles also says if a fire damaged at most 10% of the house, New York City names the borough.
+- `code/new_york_fire_repairs.py`: works out what repairing a home after a fire costs in New York City, by borough and for one apartment, from NYC Open Data. Python 3, nothing to install: `python3 code/new_york_fire_repairs.py`.
 
 Read 2026-12-26 from the public records of:
 
@@ -156,6 +176,7 @@ Read 2026-12-26 from the public records of:
 - Metro Nashville: https://data.nashville.gov/
 - Miami-Dade County: https://gis-mdc.opendata.arcgis.com/
 - Montgomery County: https://data.montgomerycountymd.gov/d/m88u-pqki
+- New York City Department of Buildings, on NYC Open Data: https://data.cityofnewyork.us/d/rbx6-tga4
 
 The companies have no part in this dataset. Their names are those written on the permits.
 
