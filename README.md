@@ -1,6 +1,6 @@
 # What home repairs cost in US cities: prices written on city permits
 
-In many US cities a permit is needed before a company puts in a water heater, a sewer line or new water pipes, or repairs a house after a fire, and the price of the job is written on it. This is what 9,118 permits say, by place and, for the plumbing work, by company. No row holds a name or an address of a home.
+In many US cities a permit is needed before a company puts in a water heater, a sewer line or new water pipes, waterproofs a basement, or repairs a house after a fire, and the price of the job is written on it. This is what 10,209 permits say, by place and, except after a fire, by company. No row holds a name or an address of a home.
 
 ## New water heater with a tank
 
@@ -124,6 +124,31 @@ With a check of a price you were given: [waterdamagerepair.now/water-line-cost](
 | Holt Plumbing | Nashville, TN | 24 | $2,735 | $2,485 and $2,985 |
 | Precision Plumbing | Nashville, TN | 11 | $3,198 | $2,759 and $6,046 |
 
+## Waterproofing a home's basement
+
+With a check of a price you were given: [waterdamagerepair.now/basement-waterproofing-cost](https://waterdamagerepair.now/basement-waterproofing-cost)
+
+| Place | Permits | Middle price | Half were between |
+|---|---:|---:|---|
+| Cleveland, OH | 371 | $11,357 | $7,905 and $19,779 |
+| Minneapolis, MN | 720 | $8,367 | $5,700 and $11,500 |
+
+| Company | Place | Permits | Middle price | Half were between |
+|---|---|---:|---:|---|
+| Ohio State Waterproofing | Cleveland, OH | 106 | $23,364 | $19,733 and $27,970 |
+| Cleveland Basement Systems | Cleveland, OH | 14 | $13,377 | $12,207 and $14,792 |
+| USA Waterproofing | Cleveland, OH | 21 | $10,500 | $7,960 and $12,700 |
+| Groundworks | Cleveland, OH | 138 | $8,350 | $6,500 and $10,290 |
+| Complete Basement Systems | Minneapolis, MN | 15 | $14,000 | $11,764 and $16,328 |
+| Waterproofing NE | Minneapolis, MN | 61 | $11,250 | $7,500 and $13,500 |
+| Groundworks | Minneapolis, MN | 177 | $10,400 | $7,100 and $14,800 |
+| Standard Water Control Systems | Minneapolis, MN | 204 | $7,965 | $5,918 and $10,200 |
+| Rite-Way Waterproofing | Minneapolis, MN | 22 | $7,850 | $7,125 and $8,875 |
+| DBS Residential Solutions | Minneapolis, MN | 24 | $7,761 | $6,058 and $10,311 |
+| American Waterworks | Minneapolis, MN | 52 | $7,463 | $4,763 and $10,521 |
+| SafeBasements | Minneapolis, MN | 81 | $7,170 | $4,395 and $10,682 |
+| Final Solutions Waterproofing | Minneapolis, MN | 19 | $4,900 | $3,950 and $5,000 |
+
 ## Repair of a home after a fire
 
 With a check of a price you were given: [waterdamagerepair.now/house-fire-repair-cost](https://waterdamagerepair.now/house-fire-repair-cost)
@@ -154,7 +179,8 @@ With a check of a price you were given: [waterdamagerepair.now/house-fire-repair
 - `data/sewer-line-permits.csv`: one row per sewer line job, with how it was done and its length in feet where the permit says it.
 - `data/repipe-permits.csv`: one row per home, with its size in square feet where the record holds it.
 - `data/water-line-permits.csv`: one row per new line, with its length in feet where the permit says it.
-- `data/house-fire-repair-permits.csv`: one row per home repaired after a fire: the building alone, without cleaning smoke or belongings. Los Angeles also says if a fire damaged at most 10% of the house, New York City names the borough.
+- `data/basement-waterproofing-permits.csv`: one row per home, with the length of the drain in feet where the permit says it.
+- `data/house-fire-repair-permits.csv`: one row per home repaired after a fire: the building alone, without cleaning smoke or belongings. Los Angeles also says if a fire damaged at most 10% of the house, New York City names the borough, San Francisco says if the house is for one family or two.
 - `code/new_york_fire_repairs.py`: works out what repairing a home after a fire costs in New York City, by borough and for one apartment, from NYC Open Data. Python 3, nothing to install: `python3 code/new_york_fire_repairs.py`.
 
 Read 2026-12-26 from the public records of:
@@ -166,6 +192,7 @@ Read 2026-12-26 from the public records of:
 - City of Everett: https://data.everettwa.gov/d/3w3u-656c
 - City of Kansas City: https://data.kcmo.org/d/ntw8-aacc
 - City of Los Angeles: https://data.lacity.org/d/pi9x-tg5x
+- City of Minneapolis: https://opendata.minneapolismn.gov/
 - City of New Orleans: https://data.nola.gov/d/rcm3-fn58
 - City of Orlando: https://data.cityoforlando.net/d/ryhf-m453
 - City of Rockford: https://illinois-edp.data.socrata.com/d/3k8p-pkx8
