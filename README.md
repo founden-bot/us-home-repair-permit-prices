@@ -1,6 +1,6 @@
 # What home repairs cost in US cities: prices written on city permits
 
-In many US cities a permit is needed before a company puts in a water heater, a sewer line or new water pipes, waterproofs a basement, seals a crawl space, replaces a roof or repairs a house after a fire, and the price of the job is written on it. This is what 22,928 permits say, by place and, except after a fire, by company. No row holds a name or an address of a home.
+In many US cities a permit is needed before a company puts in a water heater, a sewer line or new water pipes, waterproofs a basement, seals a crawl space, replaces a roof or windows, or repairs a house after a fire, and the price of the job is written on it. This is what 27,785 permits say, by place and, except after a fire, by company. No row holds a name or an address of a home.
 
 ## New water heater with a tank
 
@@ -180,7 +180,7 @@ With a check of a price you were given: [waterdamagerepair.now/roof-replacement-
 | Buffalo, NY | 1,330 | $15,755 | $10,133 and $20,975 |
 | Orlando, FL | 2,043 | $13,400 | $9,811 and $18,521 |
 | Minneapolis, MN | 4,007 | $12,490 | $9,000 and $17,000 |
-| Cleveland, OH | 2,283 | $10,000 | $7,443 and $14,008 |
+| Cleveland, OH | 3,513 | $10,250 | $7,500 and $14,385 |
 
 | Company | Place | Permits | Middle price | Half were between |
 |---|---|---:|---:|---|
@@ -231,19 +231,55 @@ With a check of a price you were given: [waterdamagerepair.now/roof-replacement-
 | Hoffman Weber Construction | Minneapolis, MN | 42 | $9,868 | $7,188 and $12,594 |
 | DaBella | Minneapolis, MN | 24 | $9,129 | $8,041 and $12,338 |
 | R & R Roofing | Minneapolis, MN | 54 | $8,800 | $6,750 and $10,075 |
-| Erie Home | Cleveland, OH | 67 | $21,811 | $17,155 and $26,522 |
-| Home Genius Exteriors | Cleveland, OH | 59 | $15,033 | $13,878 and $17,054 |
-| Kerns Roofing & Restoration | Cleveland, OH | 28 | $14,440 | $10,441 and $17,584 |
-| Absolute Roofing & Construction | Cleveland, OH | 42 | $13,000 | $9,125 and $19,000 |
-| Royalty Roofing | Cleveland, OH | 34 | $12,937 | $10,599 and $14,903 |
-| Mr. Roof | Cleveland, OH | 63 | $11,429 | $9,218 and $14,894 |
-| Ohio Roofing Siding & Slate | Cleveland, OH | 49 | $11,250 | $8,752 and $13,126 |
-| Feazel Roofing | Cleveland, OH | 37 | $10,488 | $7,939 and $15,000 |
-| West Side Roofing | Cleveland, OH | 45 | $9,750 | $7,700 and $13,000 |
-| Barbera Home | Cleveland, OH | 110 | $9,069 | $7,370 and $11,082 |
-| American Building & Kitchen Products | Cleveland, OH | 40 | $8,063 | $6,191 and $9,759 |
-| A Plus Certified Remodeling | Cleveland, OH | 43 | $8,000 | $7,154 and $9,350 |
-| Third Estimate | Cleveland, OH | 113 | $7,000 | $5,000 and $8,000 |
+| Erie Home | Cleveland, OH | 105 | $22,204 | $17,504 and $26,858 |
+| Smolyanov Home Improvement | Cleveland, OH | 60 | $20,836 | $15,424 and $26,629 |
+| Home Genius Exteriors | Cleveland, OH | 73 | $14,931 | $12,162 and $16,858 |
+| Kerns Roofing & Restoration | Cleveland, OH | 65 | $14,605 | $11,423 and $19,297 |
+| Royalty Roofing | Cleveland, OH | 54 | $12,975 | $11,032 and $15,404 |
+| Absolute Roofing & Construction | Cleveland, OH | 80 | $12,000 | $9,000 and $17,195 |
+| Mr. Roof | Cleveland, OH | 112 | $11,990 | $10,208 and $16,171 |
+| Ohio Roofing Siding & Slate | Cleveland, OH | 67 | $11,460 | $8,997 and $13,400 |
+| Crooked River Home Services | Cleveland, OH | 81 | $10,959 | $9,002 and $13,981 |
+| Feazel Roofing | Cleveland, OH | 61 | $10,500 | $7,700 and $15,627 |
+| West Side Roofing | Cleveland, OH | 50 | $9,875 | $7,850 and $13,000 |
+| Franciscus Roofing | Cleveland, OH | 74 | $9,845 | $8,015 and $13,268 |
+| Barbera Home | Cleveland, OH | 150 | $9,779 | $7,620 and $11,892 |
+| 1st Choice Roofing | Cleveland, OH | 42 | $8,886 | $6,500 and $11,130 |
+| A Plus Certified Remodeling | Cleveland, OH | 53 | $8,000 | $7,000 and $10,000 |
+| American Building & Kitchen Products | Cleveland, OH | 43 | $7,925 | $6,081 and $9,675 |
+| Third Estimate | Cleveland, OH | 169 | $7,000 | $5,000 and $8,000 |
+
+## New windows in a home, per window
+
+With a check of a price you were given: [waterdamagerepair.now/renewal-by-andersen-prices](https://waterdamagerepair.now/renewal-by-andersen-prices)
+
+| Place | Permits | Middle price | Half were between |
+|---|---:|---:|---|
+| Minneapolis, MN | 3,171 | $1,976 | $1,298 and $2,676 |
+| Somerville, MA | 243 | $1,658 | $1,100 and $2,701 |
+
+| Company | Place | Permits | Middle price | Half were between |
+|---|---|---:|---:|---|
+| Lindus Construction | Minneapolis, MN | 41 | $3,500 | $3,000 and $4,333 |
+| Scherer Bros. Lumber | Minneapolis, MN | 134 | $2,899 | $2,325 and $4,120 |
+| Renewal by Andersen | Minneapolis, MN | 901 | $2,491 | $2,033 and $3,078 |
+| Pella | Minneapolis, MN | 271 | $2,327 | $1,808 and $3,112 |
+| Champion Windows | Minneapolis, MN | 60 | $2,245 | $2,051 and $2,497 |
+| Window Nation | Minneapolis, MN | 154 | $2,096 | $1,779 and $2,495 |
+| Custom Remodelers | Minneapolis, MN | 70 | $1,992 | $1,631 and $2,537 |
+| Minnesota Rusco | Minneapolis, MN | 48 | $1,779 | $1,449 and $2,114 |
+| The Home Depot | Minneapolis, MN | 272 | $1,571 | $1,244 and $2,174 |
+| A Pane in the Glass Construction | Minneapolis, MN | 55 | $1,400 | $1,200 and $2,000 |
+| Window World | Minneapolis, MN | 115 | $1,328 | $1,174 and $1,557 |
+| Universal Windows Direct | Minneapolis, MN | 60 | $1,226 | $1,082 and $1,521 |
+| The Window Store | Minneapolis, MN | 70 | $1,194 | $672 and $1,600 |
+| Window Concepts of Minnesota | Minneapolis, MN | 63 | $997 | $819 and $1,269 |
+| DaBella | Minneapolis, MN | 56 | $946 | $799 and $1,105 |
+| Meridian Properties | Minneapolis, MN | 48 | $900 | $797 and $928 |
+| Renewal by Andersen | Somerville, MA | 40 | $3,189 | $2,934 and $3,648 |
+| Window Nation | Somerville, MA | 20 | $1,595 | $1,240 and $1,709 |
+| Robicco | Somerville, MA | 28 | $1,297 | $1,051 and $1,637 |
+| Window World | Somerville, MA | 23 | $978 | $888 and $1,056 |
 
 ## Repair of a home after a fire
 
@@ -278,6 +314,7 @@ With a check of a price you were given: [waterdamagerepair.now/house-fire-repair
 - `data/basement-waterproofing-permits.csv`: one row per home, with the length of the drain in feet where the permit says it.
 - `data/crawl-space-encapsulation-permits.csv`: one row per home, with the size in square feet where the permit says it, and if the permit names a dehumidifier or a drain.
 - `data/roof-replacement-permits.csv`: one row per home, with the size in roofing squares (100 square feet) and the kind of roof where the permit says it.
+- `data/window-replacement-permits.csv`: one row per job, with the number of windows and the price per window where the permit gives the number, and the company where enough of its permits were read.
 - `data/house-fire-repair-permits.csv`: one row per home repaired after a fire: the building alone, without cleaning smoke or belongings. Los Angeles also says if a fire damaged at most 10% of the house, New York City names the borough, San Francisco says if the house is for one family or two.
 - `code/new_york_fire_repairs.py`: works out what repairing a home after a fire costs in New York City, by borough and for one apartment, from NYC Open Data. Python 3, nothing to install: `python3 code/new_york_fire_repairs.py`.
 
