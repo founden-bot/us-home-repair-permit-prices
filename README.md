@@ -1,6 +1,6 @@
 # What home repairs cost in US cities: prices written on city permits
 
-In many US cities a permit is needed before a company puts in a water heater, a sewer line or new water pipes, waterproofs a basement, or repairs a house after a fire, and the price of the job is written on it. This is what 10,209 permits say, by place and, except after a fire, by company. No row holds a name or an address of a home.
+In many US cities a permit is needed before a company puts in a water heater, a sewer line or new water pipes, waterproofs a basement, seals a crawl space, replaces a roof or repairs a house after a fire, and the price of the job is written on it. This is what 22,928 permits say, by place and, except after a fire, by company. No row holds a name or an address of a home.
 
 ## New water heater with a tank
 
@@ -149,6 +149,102 @@ With a check of a price you were given: [waterdamagerepair.now/basement-waterpro
 | SafeBasements | Minneapolis, MN | 81 | $7,170 | $4,395 and $10,682 |
 | Final Solutions Waterproofing | Minneapolis, MN | 19 | $4,900 | $3,950 and $5,000 |
 
+## Sealing (encapsulating) the crawl space of a home
+
+With a check of a price you were given: [waterdamagerepair.now/crawl-space-encapsulation-cost](https://waterdamagerepair.now/crawl-space-encapsulation-cost)
+
+| Place | Permits | Middle price | Half were between |
+|---|---:|---:|---|
+| Greensboro, NC | 200 | $16,570 | $12,820 and $21,710 |
+| Raleigh, NC | 232 | $15,000 | $11,000 and $19,925 |
+| Cary, NC | 32 | $12,977 | $9,053 and $17,800 |
+
+| Company | Place | Permits | Middle price | Half were between |
+|---|---|---:|---:|---|
+| Groundworks | Greensboro, NC | 156 | $16,952 | $12,820 and $22,174 |
+| Carolina Basement Systems | Greensboro, NC | 36 | $15,926 | $13,763 and $19,359 |
+| Carolina Basement Systems | Raleigh, NC | 26 | $18,983 | $12,463 and $23,174 |
+| Groundworks | Raleigh, NC | 169 | $15,400 | $12,100 and $20,000 |
+| Regional Foundation & Crawl Space Repair | Raleigh, NC | 10 | $12,509 | $11,767 and $14,836 |
+| Groundworks | Cary, NC | 15 | $16,100 | $9,800 and $19,750 |
+
+## New roof on a home
+
+With a check of a price you were given: [waterdamagerepair.now/roof-replacement-cost](https://waterdamagerepair.now/roof-replacement-cost)
+
+| Place | Permits | Middle price | Half were between |
+|---|---:|---:|---|
+| Baton Rouge, LA | 1,955 | $19,017 | $13,642 and $26,934 |
+| Everett, WA | 223 | $17,914 | $12,110 and $24,388 |
+| Somerville, MA | 414 | $16,786 | $11,885 and $23,031 |
+| Buffalo, NY | 1,330 | $15,755 | $10,133 and $20,975 |
+| Orlando, FL | 2,043 | $13,400 | $9,811 and $18,521 |
+| Minneapolis, MN | 4,007 | $12,490 | $9,000 and $17,000 |
+| Cleveland, OH | 2,283 | $10,000 | $7,443 and $14,008 |
+
+| Company | Place | Permits | Middle price | Half were between |
+|---|---|---:|---:|---|
+| Erie Home | Baton Rouge, LA | 17 | $43,450 | $26,373 and $58,218 |
+| Lifetime Roofing | Baton Rouge, LA | 250 | $24,190 | $17,735 and $31,853 |
+| Gulf Coast Construction and Restoration | Baton Rouge, LA | 50 | $20,270 | $15,200 and $23,999 |
+| Legacy Home Services | Baton Rouge, LA | 91 | $19,821 | $15,492 and $25,588 |
+| Pelican Roofing | Baton Rouge, LA | 45 | $19,465 | $14,433 and $24,611 |
+| Hargrove Roofing | Baton Rouge, LA | 29 | $19,156 | $15,642 and $29,062 |
+| Premier South | Baton Rouge, LA | 339 | $18,920 | $12,573 and $27,734 |
+| Garcia Roofing | Baton Rouge, LA | 118 | $18,430 | $14,691 and $24,895 |
+| Best Choice Roofing | Baton Rouge, LA | 56 | $15,441 | $12,128 and $20,367 |
+| Erie Home | Everett, WA | 13 | $34,561 | $29,349 and $52,569 |
+| Four Seasons Roofing | Everett, WA | 36 | $22,464 | $17,144 and $29,117 |
+| Valentine Roofing | Everett, WA | 12 | $20,015 | $15,634 and $21,450 |
+| State Roofing | Everett, WA | 25 | $18,443 | $13,600 and $23,754 |
+| Cornerstone Roofing | Everett, WA | 16 | $16,709 | $13,115 and $20,708 |
+| Ranch Roofing | Somerville, MA | 18 | $20,193 | $10,770 and $23,881 |
+| RB Farina Roofing | Somerville, MA | 41 | $17,874 | $12,350 and $22,277 |
+| Greater Boston Roofing | Somerville, MA | 19 | $10,000 | $9,500 and $12,000 |
+| Erie Home | Buffalo, NY | 55 | $28,152 | $23,363 and $37,357 |
+| Black Rock Roofing | Buffalo, NY | 42 | $16,520 | $12,445 and $19,870 |
+| Stellar Roofing | Buffalo, NY | 32 | $16,409 | $13,226 and $19,652 |
+| Nataliya Ava Roofing & Siding | Buffalo, NY | 72 | $14,388 | $11,031 and $20,396 |
+| The Roofing Experts | Orlando, FL | 34 | $22,152 | $15,350 and $28,800 |
+| Eustis Roofing | Orlando, FL | 38 | $19,925 | $14,616 and $26,875 |
+| Universal Roof & Contracting | Orlando, FL | 40 | $17,337 | $13,671 and $24,986 |
+| Janney Roofing | Orlando, FL | 33 | $16,715 | $12,150 and $20,436 |
+| Gold Key Roofing | Orlando, FL | 140 | $14,313 | $11,242 and $18,086 |
+| Gravity Roofing | Orlando, FL | 27 | $13,980 | $9,890 and $17,813 |
+| Southern Traditions Roofing | Orlando, FL | 32 | $11,875 | $9,325 and $16,850 |
+| Skylight Roofing | Orlando, FL | 97 | $11,030 | $8,820 and $14,403 |
+| Lindus Construction | Minneapolis, MN | 30 | $28,000 | $22,250 and $36,000 |
+| Erie Home | Minneapolis, MN | 14 | $27,324 | $22,292 and $31,195 |
+| Garlock-French Roofing | Minneapolis, MN | 51 | $21,479 | $15,948 and $30,474 |
+| True North Roofing | Minneapolis, MN | 36 | $18,825 | $14,681 and $22,250 |
+| Red Line Contracting | Minneapolis, MN | 40 | $17,000 | $13,936 and $19,250 |
+| Bold North Roofing | Minneapolis, MN | 34 | $16,500 | $13,000 and $20,000 |
+| Kaufman Sheet Metal Roofing | Minneapolis, MN | 218 | $15,311 | $12,924 and $19,108 |
+| eRoof | Minneapolis, MN | 44 | $15,091 | $12,803 and $19,526 |
+| Minnesota Exteriors | Minneapolis, MN | 32 | $15,027 | $13,121 and $17,181 |
+| Sela Roofing & Remodeling | Minneapolis, MN | 115 | $15,000 | $11,500 and $17,000 |
+| Nokomis Roofing | Minneapolis, MN | 50 | $14,000 | $11,325 and $16,000 |
+| Walker Roofing | Minneapolis, MN | 40 | $13,503 | $11,569 and $15,553 |
+| Precision Exteriors | Minneapolis, MN | 50 | $12,000 | $9,525 and $15,000 |
+| Legacy Restoration | Minneapolis, MN | 57 | $11,641 | $8,142 and $16,473 |
+| Summit Construction Group | Minneapolis, MN | 103 | $10,000 | $8,000 and $15,000 |
+| Hoffman Weber Construction | Minneapolis, MN | 42 | $9,868 | $7,188 and $12,594 |
+| DaBella | Minneapolis, MN | 24 | $9,129 | $8,041 and $12,338 |
+| R & R Roofing | Minneapolis, MN | 54 | $8,800 | $6,750 and $10,075 |
+| Erie Home | Cleveland, OH | 67 | $21,811 | $17,155 and $26,522 |
+| Home Genius Exteriors | Cleveland, OH | 59 | $15,033 | $13,878 and $17,054 |
+| Kerns Roofing & Restoration | Cleveland, OH | 28 | $14,440 | $10,441 and $17,584 |
+| Absolute Roofing & Construction | Cleveland, OH | 42 | $13,000 | $9,125 and $19,000 |
+| Royalty Roofing | Cleveland, OH | 34 | $12,937 | $10,599 and $14,903 |
+| Mr. Roof | Cleveland, OH | 63 | $11,429 | $9,218 and $14,894 |
+| Ohio Roofing Siding & Slate | Cleveland, OH | 49 | $11,250 | $8,752 and $13,126 |
+| Feazel Roofing | Cleveland, OH | 37 | $10,488 | $7,939 and $15,000 |
+| West Side Roofing | Cleveland, OH | 45 | $9,750 | $7,700 and $13,000 |
+| Barbera Home | Cleveland, OH | 110 | $9,069 | $7,370 and $11,082 |
+| American Building & Kitchen Products | Cleveland, OH | 40 | $8,063 | $6,191 and $9,759 |
+| A Plus Certified Remodeling | Cleveland, OH | 43 | $8,000 | $7,154 and $9,350 |
+| Third Estimate | Cleveland, OH | 113 | $7,000 | $5,000 and $8,000 |
+
 ## Repair of a home after a fire
 
 With a check of a price you were given: [waterdamagerepair.now/house-fire-repair-cost](https://waterdamagerepair.now/house-fire-repair-cost)
@@ -180,30 +276,37 @@ With a check of a price you were given: [waterdamagerepair.now/house-fire-repair
 - `data/repipe-permits.csv`: one row per home, with its size in square feet where the record holds it.
 - `data/water-line-permits.csv`: one row per new line, with its length in feet where the permit says it.
 - `data/basement-waterproofing-permits.csv`: one row per home, with the length of the drain in feet where the permit says it.
+- `data/crawl-space-encapsulation-permits.csv`: one row per home, with the size in square feet where the permit says it, and if the permit names a dehumidifier or a drain.
+- `data/roof-replacement-permits.csv`: one row per home, with the size in roofing squares (100 square feet) and the kind of roof where the permit says it.
 - `data/house-fire-repair-permits.csv`: one row per home repaired after a fire: the building alone, without cleaning smoke or belongings. Los Angeles also says if a fire damaged at most 10% of the house, New York City names the borough, San Francisco says if the house is for one family or two.
 - `code/new_york_fire_repairs.py`: works out what repairing a home after a fire costs in New York City, by borough and for one apartment, from NYC Open Data. Python 3, nothing to install: `python3 code/new_york_fire_repairs.py`.
 
-Read 2026-12-26 from the public records of:
+Read 2026-12-27 from the public records of:
 
+- City of Baton Rouge and East Baton Rouge Parish: https://data.brla.gov/d/7fq7-8j7r
 - City of Buffalo: https://data.buffalony.gov/d/9p2d-f3yt
 - City of Chicago: https://data.cityofchicago.org/d/ydr8-5enu
 - City of Cleveland: https://data.clevelandohio.gov/
 - City of Corona: https://corstat.coronaca.gov/d/2agx-camz
 - City of Everett: https://data.everettwa.gov/d/3w3u-656c
+- City of Greensboro: https://data.greensboro-nc.gov/
 - City of Kansas City: https://data.kcmo.org/d/ntw8-aacc
 - City of Los Angeles: https://data.lacity.org/d/pi9x-tg5x
 - City of Minneapolis: https://opendata.minneapolismn.gov/
 - City of New Orleans: https://data.nola.gov/d/rcm3-fn58
 - City of Orlando: https://data.cityoforlando.net/d/ryhf-m453
+- City of Raleigh: https://data-ral.opendata.arcgis.com/
 - City of Rockford: https://illinois-edp.data.socrata.com/d/3k8p-pkx8
 - City of San Francisco: https://data.sfgov.org/d/i98e-djp9
 - City of Seattle: https://data.seattle.gov/d/76t5-zqzr
+- City of Somerville: https://data.somervillema.gov/d/nneb-s3f7
 - County of Marin: https://data.marincounty.gov/d/mkbn-caye
 - East Baton Rouge Parish: https://data.brla.gov/d/7fq7-8j7r
 - Metro Nashville: https://data.nashville.gov/
 - Miami-Dade County: https://gis-mdc.opendata.arcgis.com/
 - Montgomery County: https://data.montgomerycountymd.gov/d/m88u-pqki
 - New York City Department of Buildings, on NYC Open Data: https://data.cityofnewyork.us/d/rbx6-tga4
+- Town of Cary: https://data.townofcary.org/
 
 The companies have no part in this dataset. Their names are those written on the permits.
 

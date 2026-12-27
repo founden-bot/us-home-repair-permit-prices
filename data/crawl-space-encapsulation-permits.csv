@@ -1,0 +1,465 @@
+place,state_code,month,size_sqft,names_dehumidifier,names_drain_or_pump,price_on_permit_usd,company,public_body,source_url,read_on,page
+Raleigh,NC,2023-01,,no,no,7420,,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2023-01,,no,no,12672,Regional Foundation & Crawl Space Repair,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2023-03,,no,no,11963,Regional Foundation & Crawl Space Repair,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2023-08,,no,no,3200,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2023-08,,no,no,5700,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2023-08,,no,no,6600,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2023-08,,no,no,7400,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2023-08,,no,no,15000,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2023-08,,no,no,19000,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2023-09,,no,no,8400,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2023-09,,no,no,10700,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2023-09,,no,no,11000,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2023-09,,no,no,13100,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2023-09,,no,no,13500,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2023-10,,no,no,5000,,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2023-10,,no,no,7500,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2023-10,,no,no,13200,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2023-10,,no,no,14900,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2023-10,,no,no,15900,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2023-10,,no,no,17800,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2023-10,,no,no,22000,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2023-10,,no,no,35000,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2023-11,,no,no,5000,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2023-11,,no,no,9700,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2023-11,,no,no,12800,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2023-11,,no,no,16700,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2023-11,,no,no,22100,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2023-11,,no,no,26800,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2023-12,,no,no,11701,Regional Foundation & Crawl Space Repair,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2023-12,,no,no,18300,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2024-01,,no,no,17800,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2024-02,,no,no,12100,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2024-02,,no,no,15500,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2024-02,,no,no,17200,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2024-02,,no,no,18500,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2024-02,,no,no,19600,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2024-02,,no,no,19700,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2024-02,,no,no,35100,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2024-03,,no,no,13200,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2024-03,,no,no,14117,Regional Foundation & Crawl Space Repair,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2024-04,,no,no,14000,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2024-04,,no,no,14600,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2024-04,,no,no,23000,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2024-04,,no,no,24500,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2024-05,,no,no,8300,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2024-05,,no,no,9600,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2024-05,,no,no,12345,Regional Foundation & Crawl Space Repair,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2024-05,,no,no,16800,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2024-06,,no,no,13610,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2024-06,,no,no,13700,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2024-06,,no,no,15400,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2024-07,,no,no,10700,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2024-07,,no,no,10900,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2024-07,,no,no,12600,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2024-07,,no,no,15076,Regional Foundation & Crawl Space Repair,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2024-07,,no,no,17200,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2024-07,,no,no,19900,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2024-07,,no,no,23300,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2024-07,,no,no,31000,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2024-08,,no,no,8300,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2024-08,,no,no,8400,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2024-08,,no,no,11000,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2024-08,,no,no,13400,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2024-08,,no,no,15000,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2024-08,,no,no,15281,Regional Foundation & Crawl Space Repair,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2024-08,,no,no,18100,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2024-08,,no,no,18500,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2024-08,,no,no,29300,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2024-09,,no,no,15900,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2024-09,,no,no,24200,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2024-10,,no,no,8800,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2024-10,,no,no,10900,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2024-10,,no,no,11000,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2024-10,,no,no,11000,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2024-10,,no,no,12100,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2024-10,,no,no,12200,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2024-10,,no,no,14600,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2024-10,,no,no,18400,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2024-10,,yes,no,18860,Carolina Basement Systems,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2024-11,,no,no,10300,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2024-11,,no,no,10369,Regional Foundation & Crawl Space Repair,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2024-11,,no,no,12800,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2024-11,,no,no,13100,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2024-11,,no,no,13100,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2024-11,,no,no,17100,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2024-11,,no,no,20700,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2024-11,,no,no,22000,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2024-11,,no,no,22300,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2024-11,,no,no,23900,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2024-11,,no,no,25360,Regional Foundation & Crawl Space Repair,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2024-11,,no,no,32000,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2024-12,,no,no,3500,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2024-12,,no,no,5000,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2024-12,,no,no,13990,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2024-12,,no,no,20523,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2024-12,,no,no,26200,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2025-01,,no,no,9000,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2025-01,,no,no,10300,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2025-01,,no,no,13000,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2025-01,,no,no,13800,,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2025-01,,no,no,18000,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2025-01,,no,no,18000,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2025-01,,no,no,18750,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2025-01,,no,no,20000,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2025-01,,no,no,21000,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2025-01,,no,no,25000,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2025-02,,no,no,9500,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2025-02,,no,no,12500,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2025-02,,no,no,13756,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2025-02,,no,no,23328,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2025-03,,no,no,8000,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2025-03,,no,no,8000,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2025-03,,no,no,9200,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2025-03,,no,no,12750,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2025-03,,no,no,14000,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2025-03,,no,no,16000,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2025-03,,yes,yes,22538,Carolina Basement Systems,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2025-03,,no,no,23500,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2025-03,,no,no,26000,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2025-03,,no,no,47175,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2025-04,,no,no,10500,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2025-04,,no,no,17000,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2025-04,,no,no,30000,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2025-04,,no,no,35000,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2025-04,,yes,yes,44517,Carolina Basement Systems,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2025-05,,no,no,9420,Carolina Basement Systems,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2025-05,,no,no,13500,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2025-05,,no,no,19000,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2025-05,,no,no,23462,Carolina Basement Systems,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2025-06,,no,no,13000,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2025-06,,no,no,16000,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2025-06,,no,no,16500,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2025-06,,yes,yes,26273,Carolina Basement Systems,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2025-07,,no,no,6500,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2025-07,,no,no,10000,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2025-07,,yes,yes,12326,Carolina Basement Systems,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2025-07,,no,no,15000,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2025-07,,yes,yes,16372,Carolina Basement Systems,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2025-07,,no,no,17000,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2025-07,,no,no,18000,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2025-07,,no,no,20000,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2025-07,,no,no,21000,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2025-08,,no,no,6500,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2025-08,,no,no,17000,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2025-08,,no,yes,21989,Carolina Basement Systems,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2025-09,,no,yes,4750,Carolina Basement Systems,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2025-09,,no,no,15000,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2025-09,,no,no,16500,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2025-09,,no,no,18000,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2025-09,,yes,yes,18228,Advanced Structural Repair,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2025-09,,no,no,20000,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2025-09,,no,yes,21193,Carolina Basement Systems,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2025-09,,no,no,28000,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2025-09,,no,no,43000,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2025-10,,no,no,1500,,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2025-10,,no,no,4000,,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2025-10,,yes,yes,12872,Carolina Basement Systems,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2025-10,,no,no,13000,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2025-10,,no,no,15500,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2025-11,,no,no,10000,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2025-11,,no,no,11667,Triangle Radiant Barrier,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2025-11,,yes,yes,11729,Carolina Basement Systems,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2025-11,,no,no,13000,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2025-11,,no,no,14220,Triangle Radiant Barrier,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2025-11,,no,yes,15276,Carolina Basement Systems,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2025-11,,yes,yes,16489,Carolina Basement Systems,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2025-11,,no,no,18000,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2025-11,,yes,yes,24401,Carolina Basement Systems,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2025-12,,no,no,11000,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2025-12,,no,no,15500,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2025-12,,no,no,17000,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2025-12,,yes,yes,28120,,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2025-12,,no,no,28500,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2026-01,,no,no,9639,Carolina Basement Systems,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2026-01,,no,no,13500,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2026-01,,no,no,19000,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2026-01,,yes,yes,23100,Carolina Basement Systems,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2026-03,,yes,yes,9200,Carolina Basement Systems,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2026-03,,no,no,14810,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2026-04,,no,no,7220,,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2026-04,,no,no,11800,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2026-04,,no,no,12506,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2026-04,,no,no,13400,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2026-04,,no,no,15000,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2026-04,,no,no,22200,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2026-04,,no,no,26460,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2026-04,,no,no,30900,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2026-05,,no,no,14827,,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2026-05,,no,no,16400,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2026-05,,no,no,26000,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2026-05,,yes,yes,29987,Carolina Basement Systems,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2026-06,,no,yes,7438,,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2026-06,,no,yes,8500,,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2026-06,,no,no,16900,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2026-07,,no,no,4479,Regional Foundation & Crawl Space Repair,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2026-07,,no,no,7900,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2026-07,,no,no,11000,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2026-07,,yes,yes,19105,Carolina Basement Systems,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2026-08,,no,no,10800,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2026-08,,no,no,12200,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2026-08,,no,no,12800,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2026-08,,yes,no,19000,,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2026-08,,no,no,21600,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2026-09,,no,no,7250,Triangle Radiant Barrier,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2026-09,,no,no,7491,Triangle Radiant Barrier,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2026-09,,yes,no,8606,C&M Crawlspace Solutions,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2026-09,,yes,yes,10200,C&M Crawlspace Solutions,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2026-09,,yes,yes,10780,C&M Crawlspace Solutions,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2026-09,,yes,yes,11070,C&M Crawlspace Solutions,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2026-09,,yes,yes,11273,Carolina Basement Systems,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2026-09,,no,no,13400,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2026-09,,no,no,15452,'58 Foundations & Waterproofing,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2026-09,,no,no,16149,'58 Foundations & Waterproofing,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2026-09,,yes,yes,17898,Carolina Basement Systems,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2026-09,,no,no,17950,,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2026-09,,no,yes,20533,Carolina Basement Systems,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2026-09,,no,no,22200,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2026-09,,no,no,24000,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2026-10,,no,no,10400,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2026-10,,no,no,15281,'58 Foundations & Waterproofing,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2026-10,,no,no,20400,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2026-10,,no,no,26200,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2026-11,,no,no,11667,,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2026-11,,no,no,13300,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2026-11,,no,no,17300,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2026-11,,no,no,19300,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2026-11,,yes,yes,27064,Carolina Basement Systems,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2026-11,,no,no,28700,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2026-12,,no,no,8655,,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2026-12,,no,no,9700,Groundworks,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2026-12,,yes,no,20549,,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Raleigh,NC,2026-12,,yes,yes,23198,Carolina Basement Systems,City of Raleigh,https://data-ral.opendata.arcgis.com/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2023-09,2200,yes,no,12700,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2023-10,370,yes,no,5400,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2023-10,1520,yes,yes,10500,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2023-10,910,yes,yes,10500,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2023-10,1450,yes,no,14500,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2023-10,1652,no,no,17251,Carolina Basement Systems,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2023-10,1100,no,yes,20000,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2023-11,1013,no,no,12202,Carolina Basement Systems,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2023-11,1200,yes,yes,13874,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2023-11,1475,yes,no,17810,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2023-11,895,yes,yes,29656,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2023-12,1250,yes,no,10480,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2023-12,678,yes,yes,11338,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2023-12,870,yes,no,12960,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2024-02,,yes,yes,12896,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2024-02,1270,yes,yes,15346,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2024-03,1191,yes,yes,14512,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2024-04,814,no,yes,14769,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2024-04,1180,no,yes,16305,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2024-04,778,no,yes,17388,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2024-04,998,no,yes,21554,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2024-05,500,yes,yes,11875,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2024-05,665,no,yes,15048,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2024-05,769,no,yes,19179,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2024-06,1403,no,no,8070,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2024-06,1780,yes,no,11906,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2024-06,1011,no,yes,22169,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2024-06,1000,no,no,23382,Regional Foundation & Crawl Space Repair,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2024-07,493,yes,no,9024,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2024-07,1650,yes,yes,17011,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2024-08,1055,yes,yes,10776,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2024-08,1700,yes,yes,19180,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2024-08,913,yes,yes,19408,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2024-08,2275,yes,yes,24874,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2024-08,1650,yes,yes,26486,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2024-09,1791,yes,no,11479,Carolina Basement Systems,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2024-09,3184,yes,yes,21000,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2024-09,1556,yes,yes,21457,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2024-09,1296,yes,yes,23421,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2024-09,2918,yes,yes,25853,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2024-09,2667,yes,yes,26309,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2024-10,529,yes,yes,12027,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2024-10,1512,no,yes,13414,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2024-10,880,yes,yes,15742,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2024-10,3371,no,yes,29656,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2024-11,458,yes,yes,9840,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2024-11,1000,yes,yes,10500,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2024-11,415,yes,yes,12743,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2024-11,1186,no,yes,13497,Carolina Basement Systems,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2024-11,1430,no,no,14610,Regional Foundation & Crawl Space Repair,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2024-11,1676,no,no,15879,Carolina Basement Systems,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2024-11,1235,yes,yes,16717,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2024-11,1400,yes,yes,25140,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2024-11,3022,yes,no,25974,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2024-12,800,yes,no,10571,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2024-12,509,yes,yes,12690,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2024-12,1130,yes,yes,22190,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2024-12,1907,yes,yes,24218,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2025-01,1850,yes,no,13575,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2025-02,1200,no,yes,12518,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2025-02,784,yes,yes,13211,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2025-02,1000,no,yes,15204,Carolina Basement Systems,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2025-02,1194,yes,yes,25567,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2025-03,500,yes,yes,10000,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2025-03,1166,yes,yes,12846,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2025-03,1595,yes,yes,15914,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2025-03,1700,yes,yes,19705,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2025-03,1980,yes,yes,21927,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2025-03,3500,yes,yes,28912,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2025-04,1200,yes,no,9858,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2025-04,666,no,yes,11949,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2025-04,1198,yes,yes,17552,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2025-04,950,yes,yes,21817,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2025-05,1250,yes,yes,13015,Carolina Basement Systems,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2025-05,1150,yes,yes,16445,Carolina Basement Systems,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2025-05,975,yes,yes,18191,Carolina Basement Systems,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2025-05,650,yes,yes,19082,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2025-05,1256,yes,yes,19351,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2025-05,1600,yes,yes,22669,Carolina Basement Systems,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2025-05,3208,yes,yes,25005,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2025-06,600,no,no,11000,Carolina Basement Systems,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2025-06,1683,yes,yes,15629,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2025-07,750,yes,yes,10100,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2025-07,1407,yes,no,10767,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2025-07,393,yes,yes,11628,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2025-07,2190,yes,yes,12283,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2025-07,785,yes,yes,12317,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2025-07,1420,yes,yes,16616,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2025-07,1450,yes,yes,17038,Carolina Basement Systems,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2025-07,2150,yes,no,18140,Carolina Basement Systems,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2025-07,1825,yes,yes,19974,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2025-07,1550,yes,yes,21674,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2025-07,2150,yes,no,23566,Carolina Basement Systems,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2025-07,950,yes,yes,27022,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2025-07,1904,yes,yes,29673,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2025-07,1641,yes,yes,29760,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2025-07,1900,yes,yes,34368,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2025-08,800,yes,no,8061,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2025-08,1450,yes,yes,9774,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2025-08,225,no,yes,10527,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2025-08,900,yes,yes,13593,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2025-08,2500,yes,yes,15815,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2025-08,1000,yes,yes,16892,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2025-08,2400,yes,yes,17995,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2025-08,1575,yes,yes,18234,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2025-08,1950,yes,yes,19335,Carolina Basement Systems,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2025-08,575,yes,yes,26479,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2025-09,200,yes,yes,8634,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2025-09,1150,yes,yes,10271,Carolina Basement Systems,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2025-09,1100,yes,no,10648,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2025-09,1000,yes,yes,13825,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2025-09,1400,yes,yes,13852,Carolina Basement Systems,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2025-09,1200,yes,yes,14390,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2025-09,1150,yes,yes,14987,Carolina Basement Systems,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2025-09,2700,no,no,16380,,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2025-09,1200,yes,yes,19651,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2025-09,1800,yes,yes,21129,Carolina Basement Systems,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2025-09,1150,yes,yes,21296,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2025-09,2400,yes,yes,23245,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2025-09,2150,yes,yes,28779,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2025-10,700,yes,yes,2773,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2025-10,1050,yes,yes,15831,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2025-10,1100,yes,no,20441,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2025-11,440,yes,no,8226,Carolina Basement Systems,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2025-11,450,yes,yes,13091,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2025-11,1400,yes,yes,14365,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2025-11,1050,yes,yes,17871,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2025-11,1200,yes,yes,17883,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2025-11,1400,yes,yes,18737,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2025-11,850,no,yes,23461,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2025-11,2004,yes,yes,23873,Carolina Basement Systems,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2025-11,2250,yes,no,23909,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2025-11,1200,yes,yes,24350,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2025-12,700,yes,yes,11310,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2025-12,1664,yes,yes,15216,Carolina Basement Systems,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2025-12,1500,yes,yes,17099,Carolina Basement Systems,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2025-12,1650,yes,no,18858,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2025-12,900,yes,yes,21656,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2026-01,1700,yes,no,18486,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2026-01,1300,yes,yes,21976,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2026-01,1550,yes,yes,27480,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2026-02,1000,yes,no,11093,Carolina Basement Systems,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2026-02,675,yes,no,12341,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2026-02,1250,yes,yes,14691,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2026-02,1000,yes,yes,15332,Carolina Basement Systems,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2026-02,850,yes,yes,15428,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2026-02,1184,yes,yes,19430,Carolina Basement Systems,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2026-02,2650,no,yes,31960,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2026-02,1350,yes,yes,34430,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2026-03,775,no,no,10422,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2026-03,1300,yes,no,12400,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2026-03,300,yes,yes,13277,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2026-03,1314,no,no,15810,Carolina Basement Systems,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2026-03,1750,yes,yes,19420,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2026-03,909,yes,yes,25649,Carolina Basement Systems,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2026-03,2488,yes,yes,32891,Carolina Basement Systems,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2026-04,1500,yes,no,14323,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2026-04,950,no,yes,16233,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2026-04,1500,yes,yes,17911,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2026-04,1300,yes,yes,26695,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2026-04,2900,yes,yes,37924,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2026-05,1329,no,no,5854,,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2026-05,600,yes,yes,12544,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2026-05,350,yes,yes,13880,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2026-05,1022,yes,no,15549,Carolina Basement Systems,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2026-05,1100,yes,yes,21062,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2026-05,1500,yes,yes,25000,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2026-05,1838,yes,yes,25630,Carolina Basement Systems,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2026-05,2200,yes,yes,26387,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2026-05,2750,yes,yes,38330,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2026-06,2100,no,no,10052,,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2026-06,1600,yes,yes,16854,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2026-06,1200,no,yes,21399,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2026-06,1800,yes,yes,22276,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2026-06,1270,yes,yes,22874,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2026-06,1500,yes,yes,23865,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2026-06,1500,yes,yes,25940,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2026-07,1050,yes,yes,24750,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2026-07,2500,yes,yes,32857,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2026-08,800,yes,yes,10295,Carolina Basement Systems,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2026-08,2250,yes,no,12874,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2026-08,875,yes,yes,14365,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2026-08,1472,no,no,14826,,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2026-08,1200,yes,yes,16773,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2026-08,500,yes,yes,18737,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2026-08,1800,yes,yes,21390,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2026-09,825,yes,yes,12534,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2026-09,600,yes,yes,13844,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2026-09,966,yes,yes,14376,Carolina Basement Systems,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2026-09,1000,yes,yes,16524,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2026-09,1500,no,yes,21543,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2026-10,624,no,no,4950,,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2026-10,685,yes,yes,12115,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2026-10,850,yes,yes,15568,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2026-10,1200,yes,yes,19156,Carolina Basement Systems,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2026-10,2950,no,yes,33883,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2026-11,1200,no,no,10000,,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2026-11,2400,yes,yes,17849,Groundworks,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2026-12,896,yes,yes,15973,Carolina Basement Systems,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Greensboro,NC,2026-12,1257,yes,yes,19823,Carolina Basement Systems,City of Greensboro,https://data.greensboro-nc.gov/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Cary,NC,2023-04,1500,,,6950,,Town of Cary,https://data.townofcary.org/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Cary,NC,2024-03,800,,,2000,,Town of Cary,https://data.townofcary.org/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Cary,NC,2024-06,627,,,4869,,Town of Cary,https://data.townofcary.org/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Cary,NC,2024-06,1900,,,8913,Groundworks,Town of Cary,https://data.townofcary.org/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Cary,NC,2024-06,,,,9100,Groundworks,Town of Cary,https://data.townofcary.org/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Cary,NC,2024-06,,,,18100,Groundworks,Town of Cary,https://data.townofcary.org/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Cary,NC,2024-07,585,,,8500,Carolina Basement Systems,Town of Cary,https://data.townofcary.org/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Cary,NC,2024-07,932,,,20800,Groundworks,Town of Cary,https://data.townofcary.org/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Cary,NC,2024-08,,,,7700,Groundworks,Town of Cary,https://data.townofcary.org/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Cary,NC,2024-08,1417,,,23840,Regional Foundation & Crawl Space Repair,Town of Cary,https://data.townofcary.org/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Cary,NC,2024-11,1082,,,10700,,Town of Cary,https://data.townofcary.org/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Cary,NC,2025-02,1500,,,11070,,Town of Cary,https://data.townofcary.org/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Cary,NC,2025-02,1600,,,25000,Groundworks,Town of Cary,https://data.townofcary.org/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Cary,NC,2025-03,800,,,7822,Groundworks,Town of Cary,https://data.townofcary.org/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Cary,NC,2025-03,2750,,,18700,Groundworks,Town of Cary,https://data.townofcary.org/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Cary,NC,2025-04,,,,10500,Groundworks,Town of Cary,https://data.townofcary.org/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Cary,NC,2025-06,,,,15000,Groundworks,Town of Cary,https://data.townofcary.org/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Cary,NC,2025-06,2666,,,15000,Groundworks,Town of Cary,https://data.townofcary.org/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Cary,NC,2025-08,1600,,,16499,,Town of Cary,https://data.townofcary.org/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Cary,NC,2025-09,2721,,,14130,,Town of Cary,https://data.townofcary.org/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Cary,NC,2025-10,1350,,,17120,Carolina Basement Systems,Town of Cary,https://data.townofcary.org/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Cary,NC,2025-10,1114,,,21900,Groundworks,Town of Cary,https://data.townofcary.org/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Cary,NC,2025-12,,,,9587,,Town of Cary,https://data.townofcary.org/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Cary,NC,2026-01,1400,,,9981,,Town of Cary,https://data.townofcary.org/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Cary,NC,2026-01,1648,,,12500,,Town of Cary,https://data.townofcary.org/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Cary,NC,2026-03,1500,,,5203,,Town of Cary,https://data.townofcary.org/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Cary,NC,2026-05,1539,,,17700,Groundworks,Town of Cary,https://data.townofcary.org/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Cary,NC,2026-06,1787,,,24500,Groundworks,Town of Cary,https://data.townofcary.org/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Cary,NC,2026-08,1629,,,13454,C&M Crawlspace Solutions,Town of Cary,https://data.townofcary.org/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Cary,NC,2026-08,1064,,,16100,Groundworks,Town of Cary,https://data.townofcary.org/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Cary,NC,2026-08,660,,,19674,Carolina Basement Systems,Town of Cary,https://data.townofcary.org/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
+Cary,NC,2026-10,1446,,,11850,,Town of Cary,https://data.townofcary.org/,2026-12-27,https://waterdamagerepair.now/crawl-space-encapsulation-cost
