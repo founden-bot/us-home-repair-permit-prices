@@ -1,8 +1,8 @@
 # What home repairs cost in US cities: prices written on city permits
 
-In many US cities a permit is needed before a company puts in a water heater, a sewer line or new water pipes, waterproofs a basement, seals a crawl space, replaces a roof or windows, or repairs a house after a fire, and the price of the job is written on it. This is what 44,216 permits say, by place and, except after a fire, by company. No row holds a name or an address of a home.
+In many US cities a permit is needed before a company puts in a water heater, a sewer line or new water pipes, waterproofs a basement, seals a crawl space, replaces a roof or windows, installs a whole-house generator, or repairs a house after a fire, and the price of the job is written on it. This is what 46,087 permits say, by place and, except after a fire, by company. No row holds a name or an address of a home.
 
-To look one company up by name: [waterdamagerepair.now/contractor-prices](https://waterdamagerepair.now/contractor-prices), 241 companies.
+To look one company up by name: [waterdamagerepair.now/contractor-prices](https://waterdamagerepair.now/contractor-prices), 255 companies.
 
 ## New water heater with a tank
 
@@ -514,6 +514,47 @@ With a check of a price you were given: [waterdamagerepair.now/renewal-by-anders
 | [Robicco](https://waterdamagerepair.now/contractor-prices/robicco) | Somerville, MA | 28 | $1,297 | $1,051 and $1,637 |
 | [Window World](https://waterdamagerepair.now/contractor-prices/window-world) | Somerville, MA | 23 | $978 | $888 and $1,056 |
 
+## Whole-house standby generator, installed
+
+With a check of a price you were given: [waterdamagerepair.now/whole-house-generator-cost](https://waterdamagerepair.now/whole-house-generator-cost)
+
+| Place | Permits | Middle price | Half were between |
+|---|---:|---:|---|
+| Miami-Dade County, FL | 158 | $17,912 | $14,999 and $23,558 |
+| Marin County, CA | 45 | $15,300 | $11,000 and $19,283 |
+| East Baton Rouge Parish, LA | 1,347 | $13,640 | $12,640 and $15,000 |
+| Cleveland, OH | 171 | $11,900 | $10,910 and $13,037 |
+| Kansas City, MO | 150 | $11,000 | $10,000 and $13,997 |
+
+| Company | Place | Permits | Middle price | Half were between |
+|---|---|---:|---:|---|
+| Florida Power House | Miami-Dade County, FL | 14 | $23,892 | $21,247 and $29,416 |
+| [Sun Electric Works](https://waterdamagerepair.now/contractor-prices/sun-electric-works) | Miami-Dade County, FL | 24 | $19,372 | $17,286 and $21,965 |
+| Falcon Gas Professional | Miami-Dade County, FL | 13 | $16,000 | $13,000 and $24,000 |
+| [Rack Energy and Rack Electric](https://waterdamagerepair.now/contractor-prices/rack-energy-and-rack-electric) | Miami-Dade County, FL | 29 | $15,971 | $14,970 and $18,985 |
+| Galvez Electrical Services | East Baton Rouge Parish, LA | 10 | $16,685 | $16,391 and $17,867 |
+| Gengatorz | East Baton Rouge Parish, LA | 15 | $16,639 | $15,744 and $18,097 |
+| Ready Power | East Baton Rouge Parish, LA | 15 | $16,400 | $14,852 and $16,738 |
+| TM Electric | East Baton Rouge Parish, LA | 18 | $15,686 | $14,100 and $16,306 |
+| [Steadfast Electric](https://waterdamagerepair.now/contractor-prices/steadfast-electric) | East Baton Rouge Parish, LA | 43 | $15,283 | $14,580 and $16,646 |
+| [HMC Generators](https://waterdamagerepair.now/contractor-prices/hmc-generators) | East Baton Rouge Parish, LA | 114 | $14,475 | $13,645 and $15,240 |
+| [Boudreaux's Electrical Service](https://waterdamagerepair.now/contractor-prices/boudreauxs-electrical-service) | East Baton Rouge Parish, LA | 25 | $14,442 | $13,300 and $15,266 |
+| [Digirolamo Electric](https://waterdamagerepair.now/contractor-prices/digirolamo-electric) | East Baton Rouge Parish, LA | 138 | $14,000 | $13,000 and $21,750 |
+| [Chustz Electric](https://waterdamagerepair.now/contractor-prices/chustz-electric) | East Baton Rouge Parish, LA | 33 | $13,825 | $12,400 and $14,965 |
+| [Gulf States Electric](https://waterdamagerepair.now/contractor-prices/gulf-states-electric) | East Baton Rouge Parish, LA | 22 | $13,475 | $11,000 and $14,959 |
+| [Valentine Mechanical Services](https://waterdamagerepair.now/contractor-prices/valentine-mechanical-services) | East Baton Rouge Parish, LA | 54 | $13,323 | $12,620 and $14,225 |
+| [Optimize Solutions](https://waterdamagerepair.now/contractor-prices/optimize-solutions) | East Baton Rouge Parish, LA | 504 | $13,140 | $12,625 and $13,825 |
+| [Performance Electrical Services](https://waterdamagerepair.now/contractor-prices/performance-electrical-services) | East Baton Rouge Parish, LA | 21 | $13,025 | $12,360 and $14,375 |
+| [JH Employee Management](https://waterdamagerepair.now/contractor-prices/jh-employee-management) | East Baton Rouge Parish, LA | 29 | $12,718 | $12,417 and $13,908 |
+| Lifelong Electric | Cleveland, OH | 18 | $12,927 | $12,025 and $13,975 |
+| [Hurricane Home Solutions](https://waterdamagerepair.now/contractor-prices/hurricane-home-solutions) | Cleveland, OH | 21 | $12,700 | $11,340 and $13,814 |
+| [Generator One](https://waterdamagerepair.now/contractor-prices/generator-one) | Cleveland, OH | 60 | $11,913 | $11,089 and $12,899 |
+| ARP Heating & Air Conditioning | Cleveland, OH | 12 | $11,400 | $10,300 and $12,725 |
+| Mattingly Bros. | Cleveland, OH | 14 | $10,132 | $8,999 and $11,395 |
+| Anthony Plumbing, Heating, Cooling & Electric | Kansas City, MO | 16 | $14,227 | $13,999 and $15,818 |
+| TSWT Acquisition | Kansas City, MO | 15 | $12,174 | $11,270 and $13,995 |
+| A.E.S. of the Midwest | Kansas City, MO | 17 | $11,000 | $9,600 and $11,500 |
+
 ## Repair of a home after a fire
 
 With a check of a price you were given: [waterdamagerepair.now/house-fire-repair-cost](https://waterdamagerepair.now/house-fire-repair-cost)
@@ -550,12 +591,14 @@ With a check of a price you were given: [waterdamagerepair.now/house-fire-repair
 - `data/crawl-space-encapsulation-permits.csv`: one row per home, with the size in square feet where the permit says it, and if the permit names a dehumidifier or a drain.
 - `data/roof-replacement-permits.csv`: one row per home, with the size in roofing squares (100 square feet) and the kind of roof where the permit says it.
 - `data/window-replacement-permits.csv`: one row per job, with the number of windows and the price per window where the permit gives the number, and the company where enough of its permits were read.
+- `data/whole-house-generator-permits.csv`: one row per home, with the size in kilowatts and the maker where the permit says it.
 - `data/house-fire-repair-permits.csv`: one row per home repaired after a fire: the building alone, without cleaning smoke or belongings. Los Angeles also says if a fire damaged at most 10% of the house, New York City names the borough, San Francisco says if the house is for one family or two.
 - `code/new_york_fire_repairs.py`: works out what repairing a home after a fire costs in New York City, by borough and for one apartment, from NYC Open Data. Python 3, nothing to install: `python3 code/new_york_fire_repairs.py`.
 
-Read 2026-12-27 from the public records of:
+Read 2027-01-01 from the public records of:
 
 - City of Baton Rouge and East Baton Rouge Parish: https://data.brla.gov/d/7fq7-8j7r
+- City of Baton Rouge and Parish of East Baton Rouge: https://data.brla.gov/
 - City of Buffalo: https://data.buffalony.gov/d/9p2d-f3yt
 - City of Chicago: https://data.cityofchicago.org/d/ydr8-5enu
 - City of Cleveland: https://data.clevelandohio.gov/
@@ -563,6 +606,7 @@ Read 2026-12-27 from the public records of:
 - City of Everett: https://data.everettwa.gov/d/3w3u-656c
 - City of Greensboro: https://data.greensboro-nc.gov/
 - City of Kansas City: https://data.kcmo.org/d/ntw8-aacc
+- City of Kansas City, Missouri: https://data.kcmo.org/
 - City of Los Angeles: https://data.lacity.org/d/pi9x-tg5x
 - City of Minneapolis: https://opendata.minneapolismn.gov/
 - City of New Orleans: https://data.nola.gov/d/rcm3-fn58
@@ -573,7 +617,7 @@ Read 2026-12-27 from the public records of:
 - City of San Francisco: https://data.sfgov.org/d/i98e-djp9
 - City of Seattle: https://data.seattle.gov/d/76t5-zqzr
 - City of Somerville: https://data.somervillema.gov/d/nneb-s3f7
-- County of Marin: https://data.marincounty.gov/d/mkbn-caye
+- County of Marin: https://data.marincounty.gov/
 - East Baton Rouge Parish: https://data.brla.gov/d/7fq7-8j7r
 - Metro Nashville: https://data.nashville.gov/
 - Miami-Dade County: https://gis-mdc.opendata.arcgis.com/
